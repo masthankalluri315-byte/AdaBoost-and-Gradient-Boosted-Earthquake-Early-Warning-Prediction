@@ -1,0 +1,2 @@
+# AdaBoost-and-Gradient-Boosted-Earthquake-Early-Warning-Prediction
+My project focuses on using machine learning to predict earthquake severity based on intensity, depth, and magnitude. I used AdaBoost and Gradient Boosting algorithms to analyze earthquake data and compare their prediction performance. The main goal was to explore how machine learning can support early warning systems and improve earthquake .
